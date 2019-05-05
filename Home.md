@@ -15,3 +15,5 @@ To build a project perform these steps:
 ![](https://user-images.githubusercontent.com/16178693/57194395-d006a100-6f46-11e9-904b-0f38a8636863.jpg)
 
 ![](https://user-images.githubusercontent.com/16178693/57194416-fe847c00-6f46-11e9-92a5-a8d3a578ec98.jpg)
+
+![](https://user-images.githubusercontent.com/16178693/57194424-1bb94a80-6f47-11e9-806d-f7a21508dca2.jpg)
