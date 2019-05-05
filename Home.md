@@ -13,3 +13,5 @@ To build a project perform these steps:
 * `export GAZEBO_PLUGIN_PATH=${GAZEBO_PLUGIN_PATH}:/home/workspace/myrobot/build`
 
 ![](https://user-images.githubusercontent.com/16178693/57194395-d006a100-6f46-11e9-904b-0f38a8636863.jpg)
+
+![](https://user-images.githubusercontent.com/16178693/57194416-fe847c00-6f46-11e9-92a5-a8d3a578ec98.jpg)
