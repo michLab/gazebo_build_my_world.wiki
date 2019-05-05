@@ -1,0 +1,14 @@
+This world consists of single floor with two apartments, hall ans storage rooms.
+Inside there are two two-wheeled robots 
+There is a plugin written, which displays message "Welcome in Michal's World!" after launching thiw world in GAZEBO. Plugin source code is in welcome_message.cpp.
+Note that you should add a path to plugin to GAZEBO PATH:
+export GAZEBO_PLUGIN_PATH=${GAZEBO_PLUGIN_PATH}:/home/workspace/project_1/build
+
+To build a project perform these steps:
+* `cd /home/workspace/myrobot`
+* `mkdir build`
+* `cd build/`
+* `cmake ../`
+* `make `
+* `export GAZEBO_PLUGIN_PATH=${GAZEBO_PLUGIN_PATH}:/home/workspace/myrobot/build`
+
